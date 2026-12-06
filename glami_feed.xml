@@ -46764,6 +46764,7 @@ Made in Italy]]></DESCRIPTION>
 <PRICE_VAT>9743.31</PRICE_VAT>
 <MANUFACTURER><![CDATA[Dior]]></MANUFACTURER>
 <CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Akcesoria damskie | Torby i torebki damskie | Torebki damskie]]></CATEGORYTEXT>
+<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[niebieski]]></VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 </SHOPITEM>
 <SHOPITEM>
@@ -55167,40 +55168,6 @@ The sneakers are second choice, they come complete with box and dustbag, but in 
 <PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[44]]></VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>IT</VAL></PARAM>
 <PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[zielony]]></VAL></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>BAG YS 2 SD FW26 17594 T_UNI</ITEM_ID>
-<ITEMGROUP_ID>15922536284500</ITEMGROUP_ID>
-<PRODUCTNAME><![CDATA[Saint Laurent Women's Gaby Large Vanity Bag, Brown]]></PRODUCTNAME>
-<DESCRIPTION><![CDATA[Composition: 100% calf leather
-
- Top zip closure
-
- One top handle
-
- Detachable shoulder strap
-
- Suede effect
-
- 22 x 15,5 x 8 cm
-
- Designer colour: CARAMEL COGNAC
-
- Made in Italy
-
- Gender: WOMEN]]></DESCRIPTION>
-<URL>https://siebentaschen.com/products/saint-laurent-gaby-large-vanity-bag-3</URL>
-<URL_SIZE>https://siebentaschen.com/products/saint-laurent-gaby-large-vanity-bag-3?variant=58016262848852</URL_SIZE>
-<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/81e0ed74ede06edd3f0283a071a38b7a.jpg?v=1793872390</IMGURL>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/a18cd0080b01d0e9519702cf0f7004bc.jpg?v=1793877706</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/3f75fef98b6634efa0ac937f8fd8c69f.jpg?v=1793870481</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/29aafbde5ceee22da836a79ff4e77591.jpg?v=1793876386</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/94cf39d6f425c11fba0a5da52020df23.jpg?v=1793876056</IMGURL_ALTERNATIVE>
-<PRICE_VAT>9342.90</PRICE_VAT>
-<MANUFACTURER><![CDATA[SAINT LAURENT]]></MANUFACTURER>
-<CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Akcesoria damskie | Torby i torebki damskie | Torebki damskie]]></CATEGORYTEXT>
-<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[brązowy]]></VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 </SHOPITEM>
 <SHOPITEM>
@@ -67936,35 +67903,6 @@ Made in Italy]]></DESCRIPTION>
 <EAN>8056713144069</EAN>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>SHO AU 1 SK FW26 17633 T_43</ITEM_ID>
-<ITEMGROUP_ID>15992586273108</ITEMGROUP_ID>
-<PRODUCTNAME><![CDATA[Autry Men's Medalist Bicolor Sneakers, Black]]></PRODUCTNAME>
-<DESCRIPTION><![CDATA[Composition: 100% Leather
-
- Inner: 100% Leather
-
- Insole: 100% Leather
-
- Round toe
-
- Made in Indonesia
-
- Gender: MEN]]></DESCRIPTION>
-<URL>https://siebentaschen.com/products/autry-medalist-bicolor-sneakers-2</URL>
-<URL_SIZE>https://siebentaschen.com/products/autry-medalist-bicolor-sneakers-2?variant=58427284848980</URL_SIZE>
-<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/7510ebab4d0687037da3f73171ccc258.jpg?v=1795087387</IMGURL>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/077464bedef6e552ae75427ffaba7284.jpg?v=1795087387</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/0d15489459f2901a4be115ced4640a1f.jpg?v=1795087387</IMGURL_ALTERNATIVE>
-<PRICE_VAT>800.82</PRICE_VAT>
-<MANUFACTURER><![CDATA[AUTRY]]></MANUFACTURER>
-<CATEGORYTEXT><![CDATA[Glami.pl | Moda męska | Buty męskie | Sneakersy męskie]]></CATEGORYTEXT>
-<PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[43]]></VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
-<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
-<EAN>8056713144076</EAN>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>SHO AU 1 SK FW26 17633 T_44</ITEM_ID>
 <ITEMGROUP_ID>15992586273108</ITEMGROUP_ID>
 <PRODUCTNAME><![CDATA[Autry Men's Medalist Bicolor Sneakers, Black]]></PRODUCTNAME>
@@ -70482,39 +70420,6 @@ Made in Italy]]></DESCRIPTION>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>SHO PR 2 ML SS26 17693 T_40</ITEM_ID>
-<ITEMGROUP_ID>15992633721172</ITEMGROUP_ID>
-<PRODUCTNAME><![CDATA[Prada Women's Platform Logo Espadrilles, Black/Grey]]></PRODUCTNAME>
-<DESCRIPTION><![CDATA[Composition: 100% Leather
-
- Inner: 100% Leather
-
- Insole: 100% Leather
-
- Sole: 100% Rubber
-
- Round toe
-
- Triangle logo detail
-
- Made in Spain
-
- Gender: WOMEN]]></DESCRIPTION>
-<URL>https://siebentaschen.com/products/prada-platform-mules</URL>
-<URL_SIZE>https://siebentaschen.com/products/prada-platform-mules?variant=58427409695060</URL_SIZE>
-<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/6412a254b1f4da22f3e12bfe09ee829e.jpg?v=1795087973</IMGURL>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/ee2b407937221e4c7cde5b67aa18d75f.jpg?v=1795087973</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/87f623eb7bb70d62933fdd0eaadb6dda.jpg?v=1795087973</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/74efa081427734c2b8991da9d1c5818d.jpg?v=1795087973</IMGURL_ALTERNATIVE>
-<PRICE_VAT>2046.54</PRICE_VAT>
-<MANUFACTURER><![CDATA[PRADA]]></MANUFACTURER>
-<CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Buty damskie | Mule damskie]]></CATEGORYTEXT>
-<PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[40]]></VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
-<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>SHO PR 2 ML SS26 17704 T_36</ITEM_ID>
 <ITEMGROUP_ID>15992634605908</ITEMGROUP_ID>
 <PRODUCTNAME><![CDATA[Prada Women's Leather Mules, Brown]]></PRODUCTNAME>
@@ -70940,6 +70845,7 @@ Made in Italy]]></DESCRIPTION>
 <PRICE_VAT>10432.91</PRICE_VAT>
 <MANUFACTURER><![CDATA[DIOR]]></MANUFACTURER>
 <CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Akcesoria damskie | Torby i torebki damskie | Torebki damskie]]></CATEGORYTEXT>
+<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[szary]]></VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 </SHOPITEM>
 <SHOPITEM>
@@ -78139,38 +78045,6 @@ Made in Italy]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[STELLA MCCARTNEY]]></MANUFACTURER>
 <CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Buty damskie | Mule damskie]]></CATEGORYTEXT>
 <PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[36]]></VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
-<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>SHO EY 2 ML SS26 17848 T_36.5</ITEM_ID>
-<ITEMGROUP_ID>16021099348308</ITEMGROUP_ID>
-<PRODUCTNAME><![CDATA[Stella McCartney Women's Sneak-Elyse Mules, Black]]></PRODUCTNAME>
-<DESCRIPTION><![CDATA[Composition: 100% Faux leather
-
- Inner: Faux leather
-
- Insole: Faux leather
-
- Sole: 100% Rubber
-
- Plateau 8 cm
-
- VEGEA vegan alternative to animal leather using grape waste
-
- Made in Spain
-
- Gender: WOMEN]]></DESCRIPTION>
-<URL>https://siebentaschen.com/products/stella-mccartney-sneak-elyse-mules-1</URL>
-<URL_SIZE>https://siebentaschen.com/products/stella-mccartney-sneak-elyse-mules-1?variant=58603592941908</URL_SIZE>
-<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/044cbe067fa64926d9cc53c56e0968ca.jpg?v=1795609667</IMGURL>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/75cacb720f8de81c6b75fea81a607185.jpg?v=1795609667</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/fe599d59aae8f90c88fef2c01b42278d.jpg?v=1795609667</IMGURL_ALTERNATIVE>
-<PRICE_VAT>1379.19</PRICE_VAT>
-<MANUFACTURER><![CDATA[STELLA MCCARTNEY]]></MANUFACTURER>
-<CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Buty damskie | Mule damskie]]></CATEGORYTEXT>
-<PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[36.5]]></VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
 <PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
@@ -115473,6 +115347,84 @@ Made in Italy]]></DESCRIPTION>
 <CATEGORYTEXT><![CDATA[Glami.pl | Moda męska | Odzież męska | Spodnie męskie | Jeansy męskie]]></CATEGORYTEXT>
 <PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[52]]></VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>IT</VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>ACC NE 2 EL FW26 17991 T_80</ITEM_ID>
+<ITEMGROUP_ID>16075078533460</ITEMGROUP_ID>
+<PRODUCTNAME><![CDATA[Celine Triomphe Belt]]></PRODUCTNAME>
+<DESCRIPTION><![CDATA[Composition: 100% Leather
+
+ Pin buckle closure
+
+ Width: 1 in / 2.5 cm
+
+ Made in Italy
+
+ Gender: WOMEN]]></DESCRIPTION>
+<URL>https://siebentaschen.com/products/celine-triomphe-belt</URL>
+<URL_SIZE>https://siebentaschen.com/products/celine-triomphe-belt?variant=58811990507860</URL_SIZE>
+<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/da831321567f8678583840dd2cecddd1_ebe370b0-ef4f-438c-ba0a-55c8b476b4d9.jpg?v=1796556206</IMGURL>
+<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/4862559ed98cc761cdda7ec2b780aad7_aa55729c-ff9f-4ef0-86de-8ec3635f3972.jpg?v=1796556206</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/2489bc952829d8badf7041070d27c684.jpg?v=1796556206</IMGURL_ALTERNATIVE>
+<PRICE_VAT>1890.83</PRICE_VAT>
+<MANUFACTURER><![CDATA[CELINE]]></MANUFACTURER>
+<CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Akcesoria damskie | Paski damskie]]></CATEGORYTEXT>
+<PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[80 cm]]></VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>ACC NE 2 EL FW26 17991 T_95</ITEM_ID>
+<ITEMGROUP_ID>16075078533460</ITEMGROUP_ID>
+<PRODUCTNAME><![CDATA[Celine Triomphe Belt]]></PRODUCTNAME>
+<DESCRIPTION><![CDATA[Composition: 100% Leather
+
+ Pin buckle closure
+
+ Width: 1 in / 2.5 cm
+
+ Made in Italy
+
+ Gender: WOMEN]]></DESCRIPTION>
+<URL>https://siebentaschen.com/products/celine-triomphe-belt</URL>
+<URL_SIZE>https://siebentaschen.com/products/celine-triomphe-belt?variant=58811990540628</URL_SIZE>
+<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/da831321567f8678583840dd2cecddd1_ebe370b0-ef4f-438c-ba0a-55c8b476b4d9.jpg?v=1796556206</IMGURL>
+<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/4862559ed98cc761cdda7ec2b780aad7_aa55729c-ff9f-4ef0-86de-8ec3635f3972.jpg?v=1796556206</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/2489bc952829d8badf7041070d27c684.jpg?v=1796556206</IMGURL_ALTERNATIVE>
+<PRICE_VAT>1890.83</PRICE_VAT>
+<MANUFACTURER><![CDATA[CELINE]]></MANUFACTURER>
+<CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Akcesoria damskie | Paski damskie]]></CATEGORYTEXT>
+<PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[95 cm]]></VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>ACC NE 2 EL FW26 17991 T_75</ITEM_ID>
+<ITEMGROUP_ID>16075078533460</ITEMGROUP_ID>
+<PRODUCTNAME><![CDATA[Celine Triomphe Belt]]></PRODUCTNAME>
+<DESCRIPTION><![CDATA[Composition: 100% Leather
+
+ Pin buckle closure
+
+ Width: 1 in / 2.5 cm
+
+ Made in Italy
+
+ Gender: WOMEN]]></DESCRIPTION>
+<URL>https://siebentaschen.com/products/celine-triomphe-belt</URL>
+<URL_SIZE>https://siebentaschen.com/products/celine-triomphe-belt?variant=58811990573396</URL_SIZE>
+<IMGURL>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/da831321567f8678583840dd2cecddd1_ebe370b0-ef4f-438c-ba0a-55c8b476b4d9.jpg?v=1796556206</IMGURL>
+<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/4862559ed98cc761cdda7ec2b780aad7_aa55729c-ff9f-4ef0-86de-8ec3635f3972.jpg?v=1796556206</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://cdn.shopify.com/s/files/1/0694/0862/0826/files/2489bc952829d8badf7041070d27c684.jpg?v=1796556206</IMGURL_ALTERNATIVE>
+<PRICE_VAT>1890.83</PRICE_VAT>
+<MANUFACTURER><![CDATA[CELINE]]></MANUFACTURER>
+<CATEGORYTEXT><![CDATA[Glami.pl | Moda damska | Akcesoria damskie | Paski damskie]]></CATEGORYTEXT>
+<PARAM><PARAM_NAME>rozmiar</PARAM_NAME><VAL><![CDATA[75 cm]]></VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>kolor</PARAM_NAME><VAL><![CDATA[czarny]]></VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 </SHOPITEM>
 </SHOP>
